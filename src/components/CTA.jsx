@@ -1,12 +1,13 @@
 import React from "react";
 
-const CTA = () => (
-  <section className="py-20 bg-indigo-600 text-white text-center px-8">
-    <h2 className="text-4xl font-bold mb-6">Start writing smarter today with ABUN</h2>
-    <button className="bg-white text-indigo-600 px-8 py-4 rounded-lg font-semibold hover:bg-gray-100">
-      Start Free Trial
-    </button>
-  </section>
-);
-
-export default CTA;
+export default function CTA(){
+  return (
+    <section className="py-16 bg-[var(--indigo)]">
+      <div className="container-1200 text-center text-white">
+        <h2 className="text-3xl md:text-4xl font-extrabold mb-4">Start writing smarter today with ABUN</h2>
+        <p className="text-gray-100 mb-6">Generate content that ranks — fast and affordably.</p>
+        <a href="#pricing" className="inline-block px-8 py-3 rounded-lg bg-white text-[var(--indigo)] font-semibold">Start Free Trial</a>
+      </div>
+    </section>
+  );
+}
